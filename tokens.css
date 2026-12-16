@@ -1,0 +1,99 @@
+/* ==========================================================================
+   OSTERIA VERO — 3-Layer Design Token Spine
+   Product #20 (demo18, Single-Page) | Soft Fonts: Noto Serif + Noto Sans
+   Themes: tuscany-linen (default) | olive-grove | candlelit-cellar
+   ========================================================================== */
+
+:root {
+  --font-display: 'Noto Serif', Georgia, serif;
+  --font-body: 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.015rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.42rem;
+  --text-2xl: clamp(1.72rem, 2.75vw, 2.32rem);
+  --text-3xl: clamp(2.15rem, 3.9vw, 3.25rem);
+
+  --leading-tight: 1.22;
+  --leading-snug: 1.38;
+  --leading-body: 1.72;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  --ease-hearth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast: 220ms;
+  --dur-med: 460ms;
+  --dur-slow: 780ms;
+
+  --container-max: 1180px;
+}
+
+/* Theme 1: Tuscany Linen (Default Warm Cream & Terracotta) */
+:root,
+[data-theme="tuscany-linen"] {
+  --bg: #FAF6EE;
+  --bg-subtle: #F2EBD9;
+  --surface: #FFFDF9;
+  --surface-tint: #F6F0E3;
+  --fg: #2D241E;
+  --fg-muted: #62564D;
+  --fg-soft: #8A7D72;
+  --border: rgba(45, 36, 30, 0.11);
+  --border-strong: rgba(45, 36, 30, 0.21);
+  --accent: #9E3E2F;
+  --accent-hover: #833225;
+  --accent-soft: rgba(158, 62, 47, 0.1);
+  --accent-fg: #FFFBF7;
+  --olive: #5E6E4E;
+  --shadow-soft: 0 18px 44px rgba(45, 36, 30, 0.075);
+  --shadow-card: 0 8px 24px rgba(45, 36, 30, 0.05);
+  --nav-bg: rgba(250, 246, 238, 0.92);
+}
+
+/* Theme 2: Olive Grove (Soft Sage-Parchment) */
+[data-theme="olive-grove"] {
+  --bg: #F3F4EC;
+  --bg-subtle: #E8EAD9;
+  --surface: #FBFBF6;
+  --surface-tint: #ECEEE0;
+  --fg: #262B22;
+  --fg-muted: #565F4F;
+  --fg-soft: #7B8574;
+  --border: rgba(38, 43, 34, 0.11);
+  --border-strong: rgba(38, 43, 34, 0.21);
+  --accent: #4F6442;
+  --accent-hover: #3F5134;
+  --accent-soft: rgba(79, 100, 66, 0.11);
+  --accent-fg: #FAFBF7;
+  --olive: #9E5C3B;
+  --shadow-soft: 0 18px 44px rgba(38, 43, 34, 0.07);
+  --shadow-card: 0 8px 24px rgba(38, 43, 34, 0.05);
+  --nav-bg: rgba(243, 244, 236, 0.92);
+}
+
+/* Theme 3: Candlelit Cellar (Warm Espresso-Wine Dark) */
+[data-theme="candlelit-cellar"] {
+  --bg: #1C1715;
+  --bg-subtle: #241E1B;
+  --surface: #27201D;
+  --surface-tint: #302824;
+  --fg: #F4EDE4;
+  --fg-muted: #C4B8AB;
+  --fg-soft: #96897C;
+  --border: rgba(244, 237, 228, 0.12);
+  --border-strong: rgba(244, 237, 228, 0.24);
+  --accent: #D68C6B;
+  --accent-hover: #E2A184;
+  --accent-soft: rgba(214, 140, 107, 0.15);
+  --accent-fg: #1D1614;
+  --olive: #9BB086;
+  --shadow-soft: 0 20px 48px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.28);
+  --nav-bg: rgba(28, 23, 21, 0.92);
+}
